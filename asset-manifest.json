@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/many-simple-miniprojecti/static/css/main.c28582f6.css",
+    "main.js": "/many-simple-miniprojecti/static/js/main.da510d5c.js",
+    "static/media/فروشگاه-آرایشی-صدف-پاسداران-4.webp": "/many-simple-miniprojecti/static/media/فروشگاه-آرایشی-صدف-پاسداران-4.078a1e112953be77086b.webp",
+    "index.html": "/many-simple-miniprojecti/index.html",
+    "main.c28582f6.css.map": "/many-simple-miniprojecti/static/css/main.c28582f6.css.map",
+    "main.da510d5c.js.map": "/many-simple-miniprojecti/static/js/main.da510d5c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c28582f6.css",
+    "static/js/main.da510d5c.js"
+  ]
+}
