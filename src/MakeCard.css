@@ -1,0 +1,26 @@
+.container {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  /* ریسپانسیو موبایل */
+  @media (max-width: 768px) {
+    .makecard {
+      width: 160px;
+      padding: 10px;
+    }
+  
+    .makecard img {
+      width: 120px;
+      height: 120px;
+    }
+  }

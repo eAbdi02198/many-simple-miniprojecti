@@ -1,0 +1,55 @@
+/* استایل کلی لیست */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    max-width: 400px;
+  }
+  
+  /* استایل هر آیتم */
+  li {
+    background: #fff;
+    margin-bottom: 12px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    font-family: "Vazir", sans-serif;
+  }
+  
+  li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* دکمه حذف */
+  li button {
+    background: #ff4d4f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+  }
+  
+  li button:hover {
+    background: #d9363e;
+  }
+  
+  /* ریسپانسیو موبایل */
+  @media (max-width: 480px) {
+    li {
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+    }
+  
+    li button {
+      width: 100%;
+    }
+  }

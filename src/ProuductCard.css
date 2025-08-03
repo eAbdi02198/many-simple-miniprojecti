@@ -1,0 +1,144 @@
+.makecard {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .makecard:hover {
+    transform: translateY(-5px);
+  }
+  
+  .makecard img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .makecard h1 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+    color: #333;
+  }
+  
+  .makecard p {
+    font-size: 16px;
+    color: #f76c6c;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .makecard button {
+    background-color: #f76c6c;
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .makecard button:hover {
+    background-color: #ff5252;
+  }
+  .container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+  }
+  
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  /* کارت محصول خریداری‌شده */
+  .buy-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 10px;
+    text-align: center;
+    width: 150px;
+    transition: 0.3s;
+  }
+  
+  .buy-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .buy-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .buy-card h2 {
+    font-size: 16px;
+    color: #444;
+  }
+  
+  /* تیتر سبد خرید */
+  .container h1 {
+    text-align: center;
+    color: #f76c6c;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+  
+  /* ریسپانسیو موبایل */
+  @media (max-width: 768px) {
+    .row {
+      gap: 10px;
+    }
+    .buy-card {
+      width: 120px;
+      padding: 8px;
+    }
+    .buy-card img {
+      width: 80px;
+      height: 80px;
+    }
+    .buy-card h2 {
+      font-size: 14px;
+    }
+  }
+  /* دکمه خالی کردن سبد خرید */
+button {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    margin: 20px auto;
+    display: block;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(255, 77, 77, 0.3);
+  }
+  
+  button:hover {
+    background: #ff1a1a;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(255, 77, 77, 0.4);
+  }
+  
+  button:active {
+    transform: scale(0.95);
+  }

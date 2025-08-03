@@ -1,0 +1,87 @@
+/* بک‌گراند کل صفحه */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #6a11cb, #2575fc);
+    font-family: 'Vazirmatn', sans-serif;
+  }
+  
+  /* فرم لاگین */
+  .login-form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 350px;
+  }
+  
+  .login-form h2 {
+    margin-bottom: 25px;
+    color: #333;
+  }
+  
+  /* اینپوت‌ها */
+  .login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .login-form input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 8px rgba(37,117,252,0.4);
+  }
+  
+  /* پیام خطا */
+  .login-form span {
+    display: block;
+    color: red;
+    margin-bottom: 10px;
+    font-size: 13px;
+  }
+  
+  /* دکمه ثبت */
+  .login-form button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(120deg, #6a11cb, #2575fc);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .login-form button:hover {
+    opacity: 0.9;
+  }
+  
+  /* پیام موفقیت */
+  .alert {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #4caf50;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+    font-size: 18px;
+    animation: fadeInOut 2.5s ease-in-out;
+  }
+  
+  /* افکت ظاهر و محو شدن */
+  @keyframes fadeInOut {
+    0% {opacity: 0; transform: translate(-50%, -60%);}
+    15% {opacity: 1; transform: translate(-50%, -50%);}
+    85% {opacity: 1; transform: translate(-50%, -50%);}
+    100% {opacity: 0; transform: translate(-50%, -40%);}
+  }

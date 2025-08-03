@@ -1,0 +1,21 @@
+.headermakeupshop{
+    width: 1520px;
+    height: 250px;
+    background-image: url("../public/images/makeup-shop/فروشگاه-آرایشی-صدف-پاسداران-4.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border: 5px solid wheat;
+    padding: 15px;
+    flex-direction: column;
+}
+.headermakeupshop h1{
+    color:black;
+    font-size: 55px;
+}
+.headermakeupshop p{
+    font-size: 30px;
+}

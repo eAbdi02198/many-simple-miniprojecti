@@ -1,0 +1,63 @@
+/* صفحه مودال */
+.modal-page {
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+  
+  /* پس‌زمینه تار */
+
+  /* دکمه‌ها */
+  .modal-page button,
+
+  
+  .modal-page button:hover,
+  .modal-box- button:hover {
+    background: #2980b9;
+  }
+  
+  /* انیمیشن‌ها */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes scaleIn {
+    from {
+      transform: scale(0.8);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  /* ریسپانسیو موبایل */
+  @media (max-width: 480px) {
+    .modal-box- {
+      width: 90%;
+      padding: 15px;
+    }
+  }
+  .btm{
+    padding: 10px;
+    color: aliceblue;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    cursor: pointer;
+    font-weight: 900;
+    width: 150px;
+}
